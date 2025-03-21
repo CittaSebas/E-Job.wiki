@@ -1,4 +1,4 @@
-# E-Job# 
+# E-Job
 
 E-Job é uma plataforma para encontrar trabalho temporário.
 
